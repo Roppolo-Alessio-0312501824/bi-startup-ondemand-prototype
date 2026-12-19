@@ -1,0 +1,321 @@
+fornitore_id,nome,categoria_servizio,zona
+1,SmartLab #001,Manutenzione Casa,Nord
+2,RapidoNetwork #002,Pulizie,Isole
+3,CasaGroup #003,Manutenzione Casa,Nord
+4,RapidoPoint #004,Pulizie,Nord
+5,ExpressPartner #005,Pulizie,Sud
+6,RapidoGroup #006,Manutenzione Casa,Isole
+7,RapidoPoint #007,Benessere,Nord
+8,TechGroup #008,Assistenza IT,Nord
+9,NuovaCare #009,Pulizie,Nord
+10,ProServizi #010,Manutenzione Casa,Centro
+11,CasaServizi #011,Manutenzione Casa,Centro
+12,ProntoPartner #012,Manutenzione Casa,Nord
+13,NuovaNetwork #013,Consegna Express,Nord
+14,ExpressCare #014,Manutenzione Casa,Centro
+15,ExpressSoluzioni #015,Benessere,Isole
+16,ProNetwork #016,Assistenza IT,Centro
+17,RapidoHub #017,Consegna Express,Centro
+18,ExpressHub #018,Manutenzione Casa,Nord
+19,ProPlus #019,Consegna Express,Nord
+20,TechServizi #020,Consegna Express,Nord
+21,CasaPartner #021,Benessere,Sud
+22,TechGroup #022,Manutenzione Casa,Sud
+23,TechSoluzioni #023,Consegna Express,Isole
+24,SmartCare #024,Assistenza IT,Isole
+25,ProntoPartner #025,Consegna Express,Isole
+26,ProServizi #026,Consegna Express,Isole
+27,CasaPartner #027,Assistenza IT,Nord
+28,RapidoHub #028,Assistenza IT,Nord
+29,VerdeSoluzioni #029,Benessere,Nord
+30,ProntoSoluzioni #030,Assistenza IT,Centro
+31,NuovaNetwork #031,Manutenzione Casa,Nord
+32,EcoPoint #032,Pulizie,Sud
+33,CasaPoint #033,Benessere,Centro
+34,EcoServizi #034,Pulizie,Centro
+35,VerdePoint #035,Benessere,Nord
+36,CasaPartner #036,Pulizie,Nord
+37,VitaCare #037,Pulizie,Nord
+38,TechPartner #038,Consegna Express,Sud
+39,ExpressNetwork #039,Pulizie,Centro
+40,ProntoPlus #040,Manutenzione Casa,Sud
+41,ItaliaServizi #041,Manutenzione Casa,Nord
+42,ExpressSoluzioni #042,Assistenza IT,Nord
+43,ProntoSoluzioni #043,Benessere,Centro
+44,TechCare #044,Benessere,Sud
+45,CasaSoluzioni #045,Consegna Express,Sud
+46,EcoNetwork #046,Pulizie,Nord
+47,VitaLab #047,Pulizie,Isole
+48,RapidoNetwork #048,Manutenzione Casa,Nord
+49,ItaliaGroup #049,Consegna Express,Isole
+50,RapidoPlus #050,Consegna Express,Nord
+51,TechServizi #051,Pulizie,Nord
+52,EcoHub #052,Manutenzione Casa,Sud
+53,ProntoPoint #053,Benessere,Nord
+54,TechPlus #054,Manutenzione Casa,Centro
+55,RapidoGroup #055,Benessere,Centro
+56,ProNetwork #056,Manutenzione Casa,Nord
+57,VitaSoluzioni #057,Pulizie,Sud
+58,ExpressPlus #058,Consegna Express,Sud
+59,SmartHub #059,Manutenzione Casa,Sud
+60,VerdeHub #060,Pulizie,Nord
+61,SmartPlus #061,Benessere,Centro
+62,VitaPoint #062,Pulizie,Nord
+63,ExpressPoint #063,Consegna Express,Nord
+64,ExpressGroup #064,Manutenzione Casa,Nord
+65,TechSoluzioni #065,Consegna Express,Isole
+66,NuovaPoint #066,Consegna Express,Isole
+67,EcoSoluzioni #067,Assistenza IT,Sud
+68,VitaSoluzioni #068,Assistenza IT,Centro
+69,ExpressNetwork #069,Pulizie,Centro
+70,ProntoGroup #070,Pulizie,Centro
+71,VerdePoint #071,Pulizie,Centro
+72,ItaliaHub #072,Pulizie,Centro
+73,TechHub #073,Consegna Express,Nord
+74,ExpressCare #074,Consegna Express,Nord
+75,CasaPlus #075,Assistenza IT,Isole
+76,ExpressPlus #076,Pulizie,Centro
+77,ItaliaPoint #077,Consegna Express,Isole
+78,ExpressPoint #078,Manutenzione Casa,Nord
+79,SmartHub #079,Assistenza IT,Centro
+80,VitaGroup #080,Consegna Express,Nord
+81,CasaHub #081,Manutenzione Casa,Nord
+82,SmartCare #082,Pulizie,Nord
+83,CasaGroup #083,Assistenza IT,Nord
+84,CasaPoint #084,Consegna Express,Isole
+85,VitaPoint #085,Pulizie,Nord
+86,ProntoPoint #086,Manutenzione Casa,Centro
+87,VerdeServizi #087,Pulizie,Centro
+88,SmartSoluzioni #088,Consegna Express,Centro
+89,VerdeLab #089,Assistenza IT,Centro
+90,VitaPoint #090,Manutenzione Casa,Nord
+91,ProPartner #091,Consegna Express,Isole
+92,ExpressGroup #092,Pulizie,Sud
+93,ExpressLab #093,Consegna Express,Sud
+94,VerdePartner #094,Consegna Express,Centro
+95,VerdeNetwork #095,Manutenzione Casa,Nord
+96,VitaPlus #096,Assistenza IT,Isole
+97,EcoGroup #097,Pulizie,Nord
+98,RapidoCare #098,Benessere,Nord
+99,VitaServizi #099,Consegna Express,Nord
+100,NuovaPlus #100,Manutenzione Casa,Sud
+101,ProPoint #101,Consegna Express,Centro
+102,RapidoPlus #102,Assistenza IT,Sud
+103,VitaGroup #103,Benessere,Sud
+104,VitaServizi #104,Assistenza IT,Nord
+105,NuovaServizi #105,Assistenza IT,Isole
+106,VitaCare #106,Manutenzione Casa,Centro
+107,ProGroup #107,Benessere,Centro
+108,ProntoServizi #108,Manutenzione Casa,Nord
+109,CasaLab #109,Consegna Express,Isole
+110,RapidoNetwork #110,Manutenzione Casa,Nord
+111,EcoHub #111,Consegna Express,Nord
+112,EcoHub #112,Consegna Express,Centro
+113,TechServizi #113,Consegna Express,Nord
+114,VerdeLab #114,Manutenzione Casa,Nord
+115,VitaPoint #115,Assistenza IT,Centro
+116,ProNetwork #116,Manutenzione Casa,Nord
+117,VitaPoint #117,Manutenzione Casa,Isole
+118,ProGroup #118,Benessere,Nord
+119,ProntoPartner #119,Pulizie,Sud
+120,ItaliaSoluzioni #120,Manutenzione Casa,Centro
+121,TechLab #121,Consegna Express,Centro
+122,RapidoHub #122,Pulizie,Centro
+123,EcoGroup #123,Consegna Express,Centro
+124,EcoPlus #124,Manutenzione Casa,Isole
+125,ProntoPlus #125,Benessere,Nord
+126,ExpressNetwork #126,Manutenzione Casa,Nord
+127,ProSoluzioni #127,Pulizie,Centro
+128,VitaGroup #128,Assistenza IT,Sud
+129,VitaNetwork #129,Assistenza IT,Nord
+130,VerdePoint #130,Consegna Express,Centro
+131,RapidoSoluzioni #131,Consegna Express,Isole
+132,CasaNetwork #132,Manutenzione Casa,Sud
+133,VerdeHub #133,Consegna Express,Isole
+134,EcoGroup #134,Pulizie,Centro
+135,NuovaPlus #135,Consegna Express,Centro
+136,ItaliaCare #136,Assistenza IT,Nord
+137,ProHub #137,Pulizie,Isole
+138,VitaPoint #138,Pulizie,Nord
+139,RapidoHub #139,Manutenzione Casa,Sud
+140,RapidoSoluzioni #140,Manutenzione Casa,Centro
+141,ProLab #141,Benessere,Centro
+142,EcoNetwork #142,Assistenza IT,Sud
+143,ProntoPartner #143,Pulizie,Centro
+144,ItaliaPoint #144,Benessere,Isole
+145,ItaliaNetwork #145,Pulizie,Centro
+146,ProntoServizi #146,Consegna Express,Centro
+147,VitaGroup #147,Assistenza IT,Nord
+148,VerdeHub #148,Consegna Express,Centro
+149,TechCare #149,Assistenza IT,Centro
+150,VerdeSoluzioni #150,Benessere,Nord
+151,NuovaCare #151,Manutenzione Casa,Nord
+152,RapidoPoint #152,Manutenzione Casa,Centro
+153,ExpressCare #153,Consegna Express,Centro
+154,RapidoServizi #154,Benessere,Centro
+155,VerdeHub #155,Consegna Express,Nord
+156,VitaGroup #156,Consegna Express,Nord
+157,VitaPartner #157,Consegna Express,Nord
+158,TechSoluzioni #158,Consegna Express,Sud
+159,VerdeSoluzioni #159,Manutenzione Casa,Sud
+160,TechPoint #160,Manutenzione Casa,Nord
+161,EcoServizi #161,Consegna Express,Centro
+162,VerdePlus #162,Consegna Express,Nord
+163,EcoHub #163,Consegna Express,Nord
+164,EcoNetwork #164,Manutenzione Casa,Nord
+165,CasaPlus #165,Consegna Express,Nord
+166,EcoServizi #166,Assistenza IT,Centro
+167,VerdeCare #167,Consegna Express,Isole
+168,VitaNetwork #168,Consegna Express,Nord
+169,ProCare #169,Manutenzione Casa,Centro
+170,CasaHub #170,Manutenzione Casa,Sud
+171,RapidoHub #171,Consegna Express,Isole
+172,CasaServizi #172,Consegna Express,Centro
+173,EcoGroup #173,Pulizie,Nord
+174,CasaPlus #174,Consegna Express,Centro
+175,TechPlus #175,Manutenzione Casa,Nord
+176,NuovaServizi #176,Manutenzione Casa,Isole
+177,EcoLab #177,Manutenzione Casa,Nord
+178,VerdePoint #178,Manutenzione Casa,Sud
+179,VerdePlus #179,Pulizie,Nord
+180,CasaServizi #180,Pulizie,Centro
+181,SmartPlus #181,Consegna Express,Sud
+182,ExpressNetwork #182,Manutenzione Casa,Centro
+183,ProSoluzioni #183,Consegna Express,Centro
+184,SmartServizi #184,Manutenzione Casa,Isole
+185,ProntoNetwork #185,Assistenza IT,Sud
+186,VitaSoluzioni #186,Consegna Express,Nord
+187,ItaliaGroup #187,Manutenzione Casa,Centro
+188,ProntoPlus #188,Benessere,Centro
+189,ProGroup #189,Consegna Express,Centro
+190,ItaliaPoint #190,Manutenzione Casa,Nord
+191,ExpressHub #191,Assistenza IT,Nord
+192,VitaServizi #192,Consegna Express,Isole
+193,EcoPlus #193,Consegna Express,Isole
+194,SmartPoint #194,Consegna Express,Sud
+195,ExpressSoluzioni #195,Benessere,Isole
+196,VerdePartner #196,Consegna Express,Sud
+197,EcoPlus #197,Consegna Express,Sud
+198,EcoServizi #198,Consegna Express,Sud
+199,ItaliaNetwork #199,Consegna Express,Centro
+200,RapidoLab #200,Assistenza IT,Centro
+201,VerdeNetwork #201,Consegna Express,Nord
+202,RapidoPlus #202,Assistenza IT,Centro
+203,NuovaNetwork #203,Assistenza IT,Nord
+204,CasaPlus #204,Pulizie,Nord
+205,NuovaSoluzioni #205,Consegna Express,Centro
+206,VitaLab #206,Pulizie,Centro
+207,SmartGroup #207,Assistenza IT,Nord
+208,CasaGroup #208,Consegna Express,Sud
+209,VitaNetwork #209,Pulizie,Sud
+210,EcoPlus #210,Pulizie,Nord
+211,TechLab #211,Consegna Express,Nord
+212,ExpressHub #212,Benessere,Nord
+213,TechHub #213,Manutenzione Casa,Sud
+214,ProPoint #214,Assistenza IT,Sud
+215,SmartPoint #215,Benessere,Nord
+216,EcoPoint #216,Manutenzione Casa,Sud
+217,RapidoServizi #217,Pulizie,Nord
+218,ItaliaServizi #218,Consegna Express,Nord
+219,VerdeLab #219,Pulizie,Isole
+220,ItaliaHub #220,Assistenza IT,Nord
+221,EcoPlus #221,Consegna Express,Nord
+222,ProCare #222,Manutenzione Casa,Centro
+223,RapidoServizi #223,Consegna Express,Centro
+224,SmartSoluzioni #224,Consegna Express,Isole
+225,ProPartner #225,Consegna Express,Isole
+226,SmartPlus #226,Manutenzione Casa,Nord
+227,ExpressPartner #227,Consegna Express,Nord
+228,CasaGroup #228,Consegna Express,Sud
+229,NuovaPlus #229,Pulizie,Nord
+230,ProPlus #230,Assistenza IT,Isole
+231,ProntoPartner #231,Pulizie,Centro
+232,VerdeServizi #232,Consegna Express,Nord
+233,CasaSoluzioni #233,Pulizie,Sud
+234,VitaServizi #234,Assistenza IT,Nord
+235,RapidoSoluzioni #235,Consegna Express,Centro
+236,RapidoGroup #236,Consegna Express,Centro
+237,CasaPlus #237,Assistenza IT,Centro
+238,SmartGroup #238,Consegna Express,Sud
+239,NuovaCare #239,Manutenzione Casa,Centro
+240,ExpressPartner #240,Benessere,Isole
+241,VerdeNetwork #241,Consegna Express,Isole
+242,ProCare #242,Consegna Express,Centro
+243,NuovaNetwork #243,Benessere,Nord
+244,NuovaPlus #244,Assistenza IT,Sud
+245,RapidoPoint #245,Consegna Express,Isole
+246,RapidoServizi #246,Pulizie,Nord
+247,TechPartner #247,Pulizie,Centro
+248,CasaHub #248,Manutenzione Casa,Centro
+249,NuovaPlus #249,Assistenza IT,Nord
+250,ProPoint #250,Consegna Express,Centro
+251,SmartLab #251,Consegna Express,Nord
+252,RapidoGroup #252,Assistenza IT,Sud
+253,TechSoluzioni #253,Consegna Express,Sud
+254,NuovaPoint #254,Assistenza IT,Sud
+255,EcoCare #255,Pulizie,Centro
+256,EcoCare #256,Consegna Express,Nord
+257,RapidoHub #257,Assistenza IT,Sud
+258,ExpressPartner #258,Consegna Express,Sud
+259,ExpressLab #259,Pulizie,Centro
+260,ProSoluzioni #260,Consegna Express,Isole
+261,ItaliaPlus #261,Assistenza IT,Nord
+262,ExpressSoluzioni #262,Manutenzione Casa,Sud
+263,ExpressSoluzioni #263,Manutenzione Casa,Nord
+264,NuovaHub #264,Assistenza IT,Nord
+265,VerdeGroup #265,Pulizie,Centro
+266,ProntoGroup #266,Assistenza IT,Nord
+267,VitaHub #267,Pulizie,Nord
+268,SmartPlus #268,Benessere,Nord
+269,RapidoHub #269,Manutenzione Casa,Centro
+270,VerdeHub #270,Manutenzione Casa,Sud
+271,VitaHub #271,Consegna Express,Nord
+272,VitaServizi #272,Pulizie,Centro
+273,ItaliaGroup #273,Manutenzione Casa,Sud
+274,EcoPartner #274,Manutenzione Casa,Nord
+275,ItaliaCare #275,Consegna Express,Nord
+276,NuovaServizi #276,Pulizie,Sud
+277,NuovaPlus #277,Manutenzione Casa,Sud
+278,ProntoHub #278,Assistenza IT,Centro
+279,TechNetwork #279,Consegna Express,Sud
+280,SmartHub #280,Benessere,Nord
+281,ItaliaServizi #281,Consegna Express,Nord
+282,ExpressNetwork #282,Consegna Express,Sud
+283,ItaliaCare #283,Pulizie,Nord
+284,ItaliaLab #284,Benessere,Sud
+285,ProHub #285,Consegna Express,Centro
+286,TechCare #286,Manutenzione Casa,Sud
+287,EcoNetwork #287,Pulizie,Centro
+288,ExpressCare #288,Pulizie,Nord
+289,SmartPoint #289,Manutenzione Casa,Nord
+290,TechCare #290,Manutenzione Casa,Nord
+291,ExpressCare #291,Pulizie,Sud
+292,VitaPlus #292,Pulizie,Nord
+293,ItaliaPoint #293,Pulizie,Nord
+294,NuovaHub #294,Assistenza IT,Nord
+295,NuovaNetwork #295,Consegna Express,Nord
+296,CasaGroup #296,Benessere,Sud
+297,ProntoLab #297,Pulizie,Nord
+298,TechHub #298,Pulizie,Isole
+299,VerdePartner #299,Consegna Express,Nord
+300,NuovaLab #300,Consegna Express,Centro
+301,CasaSoluzioni #301,Pulizie,Centro
+302,CasaSoluzioni #302,Consegna Express,Nord
+303,CasaCare #303,Benessere,Sud
+304,RapidoLab #304,Manutenzione Casa,Isole
+305,EcoNetwork #305,Assistenza IT,Sud
+306,ItaliaPartner #306,Pulizie,Nord
+307,VerdeSoluzioni #307,Manutenzione Casa,Nord
+308,RapidoPlus #308,Consegna Express,Centro
+309,ExpressSoluzioni #309,Assistenza IT,Nord
+310,SmartSoluzioni #310,Assistenza IT,Sud
+311,CasaPartner #311,Manutenzione Casa,Centro
+312,SmartGroup #312,Assistenza IT,Centro
+313,EcoNetwork #313,Benessere,Sud
+314,ItaliaLab #314,Manutenzione Casa,Sud
+315,EcoLab #315,Consegna Express,Nord
+316,ProSoluzioni #316,Manutenzione Casa,Nord
+317,ExpressPoint #317,Manutenzione Casa,Centro
+318,ExpressHub #318,Consegna Express,Centro
+319,ExpressSoluzioni #319,Consegna Express,Nord
+320,CasaPartner #320,Assistenza IT,Centro
